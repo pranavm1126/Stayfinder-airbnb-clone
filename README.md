@@ -2,7 +2,7 @@
 
 **Student:** Pranav Magdum | **Domain:** Full Stack  
 **Repository:** [github.com/pranavm1126/airbnb-clone-prj](https://github.com/pranavm1126/airbnb-clone-prj)  
-**Live link:** Not deployed yet; run locally at `http://localhost:5173/`.
+Live Demo: https://airbnb-clone-prj.vercel.app Backend API: https://airbnb-clone-prj2-1.onrender.com
 
 ## 1. Overview
 
