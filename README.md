@@ -1,7 +1,7 @@
 # Stayfinder
 
 **Student:** Pranav Magdum | **Domain:** Full Stack  
-**Repository:** [github.com/pranavm1126/airbnb-clone-prj](https://github.com/pranavm1126/airbnb-clone-prj)  
+**Repository:** (https://github.com/pranavm1126/Stayfinder-airbnb-clone)
 Live Demo: https://airbnb-clone-prj.vercel.app Backend API: https://airbnb-clone-prj2-1.onrender.com
 
 ## 1. Overview
